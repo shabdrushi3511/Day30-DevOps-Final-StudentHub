@@ -202,3 +202,6 @@ Aspiring DevOps Engineer | AWS Learner
 
 
 
+
+## CI/CD Status
+This project includes automated Docker validation and image building using GitHub Actions.
