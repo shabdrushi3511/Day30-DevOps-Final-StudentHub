@@ -1,0 +1,15 @@
+
+services:
+  studenthub:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: studenthub-final:v1
+
+    container_name: studenthub-final-container
+
+    ports:
+      - "8080:80"
+
+    restart: unless-stopped

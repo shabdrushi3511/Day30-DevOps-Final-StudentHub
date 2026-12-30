@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub - Learning Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            background: #1e3a8a;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav {
+            background: #172554;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .welcome {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #00000012;
+        }
+
+        .card h3 {
+            color: #2563eb;
+            margin-bottom: 12px;
+        }
+
+        .progress {
+            background: #e2e8f0;
+            height: 12px;
+            border-radius: 10px;
+            margin-top: 12px;
+        }
+
+        .progress-bar {
+            width: 75%;
+            height: 12px;
+            background: #16a34a;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            background: #172554;
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to StudentHub</h1>
+        <p>Your Learning Journey Starts Here</p>
+    </header>
+
+    <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#courses">Courses</a>
+        <a href="#progress">Progress</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="welcome" id="dashboard">
+            <h2>Hello, Student!</h2>
+            <p>Learn new skills, track your progress and achieve your goals.</p>
+        </section>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Total Courses</h3>
+                <h2>04</h2>
+                <p>Courses enrolled</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <h2>02</h2>
+                <p>Courses completed</p>
+            </div>
+
+            <div class="card">
+                <h3>Learning Hours</h3>
+                <h2>45</h2>
+                <p>Hours invested</p>
+            </div>
+
+        </section>
+
+        <section class="card" id="courses" style="margin-top:25px;">
+            <h2>My Courses</h2>
+            <p>AWS Cloud Computing</p>
+            <p>Docker and DevOps</p>
+            <p>Linux Fundamentals</p>
+            <p>Git and GitHub</p>
+        </section>
+
+        <section class="card" id="progress" style="margin-top:25px;">
+            <h2>Learning Progress</h2>
+            <p>Overall course completion: 75%</p>
+            <div class="progress">
+                <div class="progress-bar"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>StudentHub | Day 30 DevOps Final Project</p>
+        <p>Built with HTML, CSS and Docker</p>
+    </footer>
+
+</body>
+</html>
