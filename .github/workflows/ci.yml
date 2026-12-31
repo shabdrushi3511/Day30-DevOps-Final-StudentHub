@@ -12,7 +12,7 @@ on:
 
 jobs:
   build:
-    name: Validate and Build Docker Image
+    name: Build and Test StudentHub
     runs-on: ubuntu-latest
 
     steps:
@@ -24,3 +24,22 @@ jobs:
 
       - name: Build Docker Image
         run: docker build -t studenthub-final:ci .
+
+      - name: Start Test Container
+        run: docker run -d --name studenthub-test -p 8080:80 studenthub-final:ci
+
+      - name: Test Website Response
+        run: |
+          for i in {1..10}; do
+            if curl -fsS http://localhost:8080/ -o /tmp/studenthub.html; then
+              break
+            fi
+            sleep 2
+          done
+
+          test -s /tmp/studenthub.html
+          grep -q "StudentHub" /tmp/studenthub.html
+
+      - name: Cleanup Test Container
+        if: always()
+        run: docker rm -f studenthub-test || true
