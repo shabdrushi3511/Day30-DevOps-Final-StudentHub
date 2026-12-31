@@ -1,207 +1,68 @@
-
-
-\# StudentHub – Final DevOps Project
-
-
-
-\## Project Overview
-
-
-
-StudentHub is a simple student learning dashboard deployed using Docker and Nginx.
-
-
-
-This project demonstrates practical DevOps concepts learned during the 30 Days AWS and DevOps Challenge.
-
-
-
-\## Technologies Used
-
-
-
-\- HTML and CSS
-
-\- Docker
-
-\- Docker Compose
-
-\- Nginx
-
-\- Git and GitHub
-
-\- GitHub Actions
-
-\- Docker Health Checks
-
-
-
-\## Project Features
-
-
-
-\- Student learning dashboard
-
-\- Course information
-
-\- Learning progress indicator
-
-\- Docker container deployment
-
-\- Docker Compose configuration
-
-\- Automatic container health checks
-
-\- GitHub Actions CI pipeline
-
-
-
-\## Project Architecture
-
-
-
-Developer
-
-&#x20;  |
-
-&#x20;  v
-
-GitHub Repository
-
-&#x20;  |
-
-&#x20;  v
-
-GitHub Actions CI Pipeline
-
-&#x20;  |
-
-&#x20;  v
-
-Docker Image Build
-
-&#x20;  |
-
-&#x20;  v
-
-Docker Compose
-
-&#x20;  |
-
-&#x20;  v
-
-Nginx Container
-
-&#x20;  |
-
-&#x20;  v
-
-StudentHub Website
-
-
-
-\## Run the Project Locally
-
-
+﻿# StudentHub - Final DevOps Project
+
+## Project Overview
+StudentHub is a simple website containerized using Docker and tested automatically using GitHub Actions.
+
+This project represents my practical learning journey during the 31 Days AWS and DevOps Challenge.
+
+## Technologies Used
+- HTML
+- Docker
+- Docker Compose
+- Nginx
+- Git and GitHub
+- GitHub Actions
+- Docker Health Checks
+
+## Project Features
+- Containerized StudentHub website
+- Lightweight Nginx Alpine image
+- Docker Compose configuration
+- Automatic container health checks
+- Automated Docker image build
+- Automated website HTTP response testing
+- Website content validation through GitHub Actions
+- Automatic test container cleanup
+
+## Run the Project Locally
 
 Clone the repository:
 
+    git clone https://github.com/shabdrushi3511/Day30-DevOps-Final-StudentHub.git
 
+Enter the project folder:
 
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
+    cd Day30-DevOps-Final-StudentHub
 
+Start the application:
 
+    docker compose up -d --build
 
-Navigate to the project:
+Open http://localhost:8080 in your browser.
 
+Stop the application:
 
+    docker compose down
 
-cd Day30-DevOps-Final-StudentHub
+## GitHub Actions CI Pipeline
+1. Checks out the repository.
+2. Validates Docker Compose configuration.
+3. Builds the Docker image.
+4. Starts a test container.
+5. Checks the website HTTP response.
+6. Verifies that the page contains StudentHub.
+7. Removes the test container.
 
+## What I Learned
+- Docker images and containers
+- Docker Compose
+- Container health checks
+- Git and GitHub
+- GitHub Actions
+- Automated website testing
+- Troubleshooting errors
 
-
-Build and start:
-
-
-
-docker compose up -d --build
-
-
-
-Open in browser:
-
-
-
-http://localhost:8080
-
-
-
-\## Useful Docker Commands
-
-
-
-Check containers:
-
-
-
-docker ps
-
-
-
-Check container health:
-
-
-
-docker inspect studenthub-final-container --format "{{.State.Health.Status}}"
-
-
-
-View logs:
-
-
-
-docker compose logs
-
-
-
-Stop application:
-
-
-
-docker compose down
-
-
-
-\## Learning Outcomes
-
-
-
-\- Created a Docker image using Dockerfile.
-
-\- Deployed an application using Docker Compose.
-
-\- Configured Docker health checks.
-
-\- Created a GitHub Actions CI workflow.
-
-\- Learned basic CI automation.
-
-\- Published a practical DevOps project.
-
-
-
-\## Author
-
-
-
+## Author
 Rushikesh Parekar
 
-
-
 Aspiring DevOps Engineer | AWS Learner
-
-
-
-
-## CI/CD Status
-This project includes automated Docker validation and image building using GitHub Actions.
